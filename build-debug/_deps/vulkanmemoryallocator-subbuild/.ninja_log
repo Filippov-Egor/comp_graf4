@@ -1,0 +1,21 @@
+# ninja log v5
+0	46	1796381566778135995	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-mkdir	6a0dec473db01d84
+0	46	1796381566778135995	/home/filippovegor/compgraf4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-mkdir	6a0dec473db01d84
+46	3106	1796381569838089938	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-download	ce98d4324aa877ea
+46	3106	1796381569838089938	/home/filippovegor/compgraf4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-download	ce98d4324aa877ea
+3106	3119	0	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-update	889b51849672605c
+3106	3119	0	/home/filippovegor/compgraf4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-update	889b51849672605c
+3119	3133	1796381569865089532	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-patch	7aed3ad7f86896e0
+3119	3133	1796381569865089532	/home/filippovegor/compgraf4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-patch	7aed3ad7f86896e0
+3133	3147	1796381569879089321	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-configure	20e2e530b60f6283
+3133	3147	1796381569879089321	/home/filippovegor/compgraf4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-configure	20e2e530b60f6283
+3147	3161	1796381569893089111	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-build	3fb60426483e7084
+3147	3161	1796381569893089111	/home/filippovegor/compgraf4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-build	3fb60426483e7084
+3161	3180	1796381569912088825	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-install	b5e011d8224dae12
+3161	3180	1796381569912088825	/home/filippovegor/compgraf4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-install	b5e011d8224dae12
+3180	3199	1796381569930088554	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-test	5387cec08608b314
+3180	3199	1796381569930088554	/home/filippovegor/compgraf4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-test	5387cec08608b314
+3199	3228	1796381569960088102	CMakeFiles/vulkanmemoryallocator-populate-complete	88e1ceacdb233eb3
+3199	3228	1796381569960088102	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-done	88e1ceacdb233eb3
+3199	3228	1796381569960088102	/home/filippovegor/compgraf4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/vulkanmemoryallocator-populate-complete	88e1ceacdb233eb3
+3199	3228	1796381569960088102	/home/filippovegor/compgraf4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-done	88e1ceacdb233eb3

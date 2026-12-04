@@ -1,0 +1,21 @@
+# ninja log v5
+0	50	1796381565238159177	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-mkdir	8b14cd82d273000a
+0	50	1796381565238159177	/home/filippovegor/compgraf4/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-mkdir	8b14cd82d273000a
+50	1397	1796381566585138900	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-download	13229b5dc7ff6fe
+50	1397	1796381566585138900	/home/filippovegor/compgraf4/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-download	13229b5dc7ff6fe
+1397	1416	0	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-update	c395233a3f9d61e6
+1397	1416	0	/home/filippovegor/compgraf4/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-update	c395233a3f9d61e6
+1416	1433	1796381566621138358	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-patch	5519870ad461d1d0
+1416	1433	1796381566621138358	/home/filippovegor/compgraf4/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-patch	5519870ad461d1d0
+1433	1445	1796381566633138177	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-configure	f77dd700ebc03989
+1433	1445	1796381566633138177	/home/filippovegor/compgraf4/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-configure	f77dd700ebc03989
+1446	1457	1796381566644138012	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-build	146f97d5cb5088a2
+1446	1457	1796381566644138012	/home/filippovegor/compgraf4/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-build	146f97d5cb5088a2
+1457	1469	1796381566657137816	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-install	b064dec43ce7cd7c
+1457	1469	1796381566657137816	/home/filippovegor/compgraf4/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-install	b064dec43ce7cd7c
+1469	1481	1796381566669137636	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-test	a44571e028fc48d1
+1469	1481	1796381566669137636	/home/filippovegor/compgraf4/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-test	a44571e028fc48d1
+1481	1499	1796381566687137365	CMakeFiles/vk-bootstrap-populate-complete	ee4724ade05b3459
+1481	1499	1796381566687137365	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-done	ee4724ade05b3459
+1481	1499	1796381566687137365	/home/filippovegor/compgraf4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate-complete	ee4724ade05b3459
+1481	1499	1796381566687137365	/home/filippovegor/compgraf4/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-done	ee4724ade05b3459

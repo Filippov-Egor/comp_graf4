@@ -1,0 +1,21 @@
+# ninja log v5
+0	44	1796381562372202324	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	129fa4c1ffb6288f
+0	44	1796381562372202324	/home/filippovegor/compgraf4/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	129fa4c1ffb6288f
+44	2201	1796381564529169850	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	c04972cc3239f8e9
+44	2201	1796381564529169850	/home/filippovegor/compgraf4/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	c04972cc3239f8e9
+2201	2217	0	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	374c1590c983861b
+2201	2217	0	/home/filippovegor/compgraf4/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	374c1590c983861b
+2217	2229	1796381564557169429	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	378fba5d2f995db
+2217	2229	1796381564557169429	/home/filippovegor/compgraf4/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	378fba5d2f995db
+2229	2242	1796381564570169233	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	8af5610a0cd3c64a
+2229	2242	1796381564570169233	/home/filippovegor/compgraf4/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	8af5610a0cd3c64a
+2242	2256	1796381564584169022	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	1c70d614b97a66a5
+2242	2256	1796381564584169022	/home/filippovegor/compgraf4/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	1c70d614b97a66a5
+2256	2267	1796381564595168857	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	3b4e744380ae4772
+2256	2267	1796381564595168857	/home/filippovegor/compgraf4/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	3b4e744380ae4772
+2267	2278	1796381564606168691	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	96f893242261b789
+2267	2278	1796381564606168691	/home/filippovegor/compgraf4/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	96f893242261b789
+2278	2297	1796381564625168405	CMakeFiles/glfw-populate-complete	d40ff9a3aef58214
+2278	2297	1796381564625168405	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	d40ff9a3aef58214
+2278	2297	1796381564625168405	/home/filippovegor/compgraf4/build-debug/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete	d40ff9a3aef58214
+2278	2297	1796381564625168405	/home/filippovegor/compgraf4/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	d40ff9a3aef58214
