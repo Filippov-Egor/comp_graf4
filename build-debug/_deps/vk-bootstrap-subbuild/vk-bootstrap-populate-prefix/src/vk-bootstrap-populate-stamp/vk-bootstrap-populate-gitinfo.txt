@@ -1,3 +1,0 @@
-repository='https://github.com/charles-lunarg/vk-bootstrap.git'
-module=''
-tag='origin'
